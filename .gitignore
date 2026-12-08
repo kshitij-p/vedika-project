@@ -1,0 +1,26 @@
+# Local models and Python environments
+/models/
+/.venv/
+/.venv-windows/
+/.venv-windows.backup-*/
+/venv/
+
+# Python caches and build files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local settings and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
